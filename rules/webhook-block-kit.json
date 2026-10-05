@@ -1,0 +1,11 @@
+{
+  "schema": "subactor.digital-twin-rule/v1",
+  "id": "twin-slack-webhook-block-kit",
+  "version": 1,
+  "kind": "webhook_formatting_rule",
+  "target": "slack_incoming_webhook",
+  "rule": {
+    "name": "block_kit_validation",
+    "description": "Validates Slack incoming webhook payloads and Block Kit JSON schemas"
+  }
+}

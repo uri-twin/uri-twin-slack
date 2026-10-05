@@ -1,0 +1,21 @@
+{
+  "name": "@subactor/twin-slack",
+  "version": "1.0.0",
+  "description": "Digital Twin Docker simulation and incoming webhook mockup for Slack and Teams notifications",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "test": "node src/index.mjs --test",
+    "smoke": "node src/index.mjs --smoke"
+  },
+  "keywords": [
+    "subactor",
+    "digital-twin",
+    "slack",
+    "webhook",
+    "notifications",
+    "smoke-test"
+  ],
+  "author": "Subactor Platform Team",
+  "license": "UNLICENSED"
+}
